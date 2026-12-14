@@ -1,42 +1,49 @@
 {
-    "build": {
-        "development": {
-            "android": {
-                "buildType": "apk"
-            },
-            "developmentClient": true,
-            "distribution": "internal",
-            "ios": {
-                "simulator": false
-            }
-        },
-        "preview": {
-            "android": {
-                "buildType": "apk"
-            },
-            "distribution": "internal",
-            "ios": {
-                "simulator": false
-            }
-        },
-        "production": {
-            "android": {
-                "buildType": "app-bundle"
-            },
-            "autoIncrement": true,
-            "ios": {
-                "simulator": false
-            }
-        }
+  "build": {
+    "development": {
+      "android": {
+        "buildType": "apk"
+      },
+      "developmentClient": true,
+      "distribution": "internal",
+      "ios": {
+        "simulator": false
+      }
     },
-    "cli": {
-        "appVersionSource": "remote",
-        "version": ">= 16.0.0"
+    "preview": {
+      "android": {
+        "buildType": "apk"
+      },
+      "distribution": "internal",
+      "ios": {
+        "simulator": false
+      }
     },
-    "submit": {
-        "production": {
-            "android": {},
-            "ios": {}
-        }
+    "production": {
+      "android": {
+        "buildType": "app-bundle"
+      },
+      "autoIncrement": true,
+      "ios": {
+        "simulator": false
+      }
+    },
+    "simulator": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "ios": {
+        "simulator": true
+      }
     }
+  },
+  "cli": {
+    "appVersionSource": "remote",
+    "version": ">= 16.0.0"
+  },
+  "submit": {
+    "production": {
+      "android": {},
+      "ios": {}
+    }
+  }
 }

@@ -20,8 +20,10 @@
       "infoPlist": {
         "NSMicrophoneUsageDescription": "moshi listens while you talk so it can respond in full duplex. Audio never leaves the device.",
         "UIBackgroundModes": [
+          "audio",
           "audio"
-        ]
+        ],
+        "ITSAppUsesNonExemptEncryption": false
       },
       "supportsTablet": true
     },
