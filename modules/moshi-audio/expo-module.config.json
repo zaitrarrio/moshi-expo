@@ -1,0 +1,16 @@
+{
+    "android": {
+        "modules": [
+            "expo.modules.moshiaudio.MoshiAudioModule"
+        ]
+    },
+    "apple": {
+        "modules": [
+            "MoshiAudioModule"
+        ]
+    },
+    "platforms": [
+        "ios",
+        "android"
+    ]
+}

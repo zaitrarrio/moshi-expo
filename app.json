@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0b0f14",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "ai.advancedai.moshi",
+      "permissions": [
+        "RECORD_AUDIO",
+        "MODIFY_AUDIO_SETTINGS"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "icon": "./assets/icon.png",
+    "ios": {
+      "bundleIdentifier": "ai.advancedai.moshi",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "moshi listens while you talk so it can respond in full duplex. Audio never leaves the device.",
+        "UIBackgroundModes": [
+          "audio"
+        ]
+      },
+      "supportsTablet": true
+    },
+    "name": "moshi",
+    "orientation": "portrait",
+    "plugins": [
+      "expo-dev-client"
+    ],
+    "scheme": "moshi",
+    "slug": "moshi-expo",
+    "userInterfaceStyle": "dark",
+    "version": "0.1.0",
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "7accdea4-c19d-4577-9c81-15f253f092ff"
+      }
+    },
+    "owner": "advanced-ai"
+  }
+}

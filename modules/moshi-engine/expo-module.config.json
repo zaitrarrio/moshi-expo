@@ -1,0 +1,16 @@
+{
+    "android": {
+        "modules": [
+            "expo.modules.moshiengine.MoshiEngineModule"
+        ]
+    },
+    "apple": {
+        "modules": [
+            "MoshiEngineModule"
+        ]
+    },
+    "platforms": [
+        "ios",
+        "android"
+    ]
+}
